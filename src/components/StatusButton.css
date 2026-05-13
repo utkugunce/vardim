@@ -1,0 +1,120 @@
+.status-button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition:
+    transform 0.3s var(--ease-spring),
+    box-shadow 0.4s var(--ease-out),
+    border-color 0.3s;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overflow: hidden;
+}
+
+.status-button:active {
+  transform: scale(0.93);
+}
+
+.status-button__ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  pointer-events: none;
+}
+
+.status-button__emoji {
+  font-size: 48px;
+  line-height: 1;
+  filter: saturate(1.2);
+}
+
+.status-button__label {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: none;
+}
+
+/* ── Blue ── */
+.status-button--blue {
+  background: linear-gradient(145deg, rgba(59, 130, 246, 0.15), rgba(59, 130, 246, 0.05));
+  border-color: rgba(59, 130, 246, 0.3);
+  color: var(--blue);
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.12);
+}
+.status-button--blue:hover {
+  box-shadow: var(--shadow-glow-blue);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+.status-button--blue .status-button__ring {
+  border-color: rgba(59, 130, 246, 0.1);
+}
+
+/* ── Green ── */
+.status-button--green {
+  background: linear-gradient(145deg, rgba(16, 185, 129, 0.15), rgba(16, 185, 129, 0.05));
+  border-color: rgba(16, 185, 129, 0.3);
+  color: var(--green);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.12);
+  animation: breatheGreen 3s ease-in-out infinite;
+}
+.status-button--green:hover {
+  box-shadow: var(--shadow-glow-green);
+  border-color: rgba(16, 185, 129, 0.5);
+}
+.status-button--green .status-button__ring {
+  border-color: rgba(16, 185, 129, 0.1);
+}
+
+/* ── Orange ── */
+.status-button--orange {
+  background: linear-gradient(145deg, rgba(245, 158, 11, 0.15), rgba(245, 158, 11, 0.05));
+  border-color: rgba(245, 158, 11, 0.3);
+  color: var(--orange);
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.12);
+}
+.status-button--orange:hover {
+  box-shadow: var(--shadow-glow-orange);
+  border-color: rgba(245, 158, 11, 0.5);
+}
+.status-button--orange .status-button__ring {
+  border-color: rgba(245, 158, 11, 0.1);
+}
+
+/* ── Purple ── */
+.status-button--purple {
+  background: linear-gradient(145deg, rgba(139, 92, 246, 0.15), rgba(139, 92, 246, 0.05));
+  border-color: rgba(139, 92, 246, 0.3);
+  color: var(--purple);
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.12);
+  animation: breathePurple 3s ease-in-out infinite;
+}
+.status-button--purple:hover {
+  box-shadow: var(--shadow-glow-purple);
+  border-color: rgba(139, 92, 246, 0.5);
+}
+.status-button--purple .status-button__ring {
+  border-color: rgba(139, 92, 246, 0.1);
+}
+
+/* ── Breathing Animations (for active travel states) ── */
+@keyframes breatheGreen {
+  0%, 100% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.12); }
+  50% { box-shadow: 0 0 45px rgba(16, 185, 129, 0.25); }
+}
+
+@keyframes breathePurple {
+  0%, 100% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.12); }
+  50% { box-shadow: 0 0 45px rgba(139, 92, 246, 0.25); }
+}

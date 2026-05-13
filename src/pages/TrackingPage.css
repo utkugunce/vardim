@@ -1,0 +1,133 @@
+.tracking-page {
+  align-items: center;
+  text-align: center;
+  gap: var(--space-lg);
+  padding-top: var(--space-xl);
+}
+
+.tracking-page__date {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: capitalize;
+  letter-spacing: 0.3px;
+}
+
+/* ── Status indicator ── */
+.tracking-page__status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-full);
+  background: var(--bg-glass);
+  border: 1px solid var(--bg-glass-border);
+}
+
+.tracking-page__status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.tracking-page__status-dot[data-color="blue"] {
+  background: var(--blue);
+  box-shadow: 0 0 8px var(--blue-glow);
+}
+.tracking-page__status-dot[data-color="green"] {
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green-glow);
+}
+.tracking-page__status-dot[data-color="orange"] {
+  background: var(--orange);
+  box-shadow: 0 0 8px var(--orange-glow);
+}
+.tracking-page__status-dot[data-color="purple"] {
+  background: var(--purple);
+  box-shadow: 0 0 8px var(--purple-glow);
+}
+
+.tracking-page__status-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ── Button area ── */
+.tracking-page__button-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg) 0;
+}
+
+/* ── Live timer ── */
+.tracking-page__timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  animation: fadeInUp 0.4s var(--ease-out);
+}
+
+.tracking-page__timer-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.tracking-page__timer-value {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(135deg, var(--blue), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Today summary card ── */
+.tracking-page__today {
+  width: 100%;
+  max-width: 360px;
+  padding: var(--space-md) var(--space-lg);
+  text-align: left;
+  animation: fadeInUp 0.5s var(--ease-out);
+}
+
+.tracking-page__today-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.tracking-page__today-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tracking-page__today-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.tracking-page__today-icon {
+  font-size: 16px;
+  width: 24px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.tracking-page__today-duration {
+  color: var(--blue);
+  font-weight: 600;
+}

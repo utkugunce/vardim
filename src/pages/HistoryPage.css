@@ -1,0 +1,42 @@
+.history-page {
+  gap: var(--space-md);
+}
+
+.history-page__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.history-page__list > div {
+  animation: fadeInUp 0.35s var(--ease-out) both;
+}
+
+/* ── Empty state ── */
+.history-page__empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--text-muted);
+  gap: var(--space-md);
+  padding: var(--space-2xl) 0;
+}
+
+.history-page__empty svg {
+  opacity: 0.3;
+}
+
+.history-page__empty-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.history-page__empty-hint {
+  font-size: 13px;
+  max-width: 260px;
+  line-height: 1.5;
+}

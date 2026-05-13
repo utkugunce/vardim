@@ -1,0 +1,100 @@
+.trip-card {
+  background: var(--bg-glass);
+  border: 1px solid var(--bg-glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  animation: fadeInUp 0.35s var(--ease-out) both;
+}
+
+.trip-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.trip-card__date {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
+
+.trip-card__delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: var(--red-soft);
+  color: var(--red);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.trip-card__delete:active {
+  transform: scale(0.9);
+}
+
+.trip-card__delete:hover {
+  background: var(--red-glow);
+}
+
+.trip-card__routes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.trip-card__route {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-sm);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.trip-card__route-icon {
+  flex-shrink: 0;
+}
+.trip-card__route-icon--to-work {
+  color: var(--blue);
+}
+.trip-card__route-icon--to-home {
+  color: var(--orange);
+}
+
+.trip-card__route-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.trip-card__route-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.trip-card__route-times {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.trip-card__route-duration {
+  font-size: 15px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.trip-card__route-duration--to-work {
+  color: var(--blue);
+}
+.trip-card__route-duration--to-home {
+  color: var(--orange);
+}
